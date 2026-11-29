@@ -1,8 +1,8 @@
 {
   "payload": {
-    "version": "3.5.3",
-    "url": "https://github.com/dvdkui23-byte/rob-run-updates/releases/download/v3.5.3/rob_run_analyzer_3.5.3.zip",
-    "sha256": "e32a7da46bce0da22e5beae6c21477079321599984233dc1d0956960a6f523fd"
+    "version": "3.5.4",
+    "url": "https://github.com/dvdkui23-byte/rob-run-updates/releases/download/v3.5.4/rob_run_analyzer_3.5.4.zip",
+    "sha256": "254b699bbc595129aade4dcbecd1a5c90b36b354321de8a3eb5c7c3cb76a8049"
   },
-  "signature": "afopfLCmHa/FO4n20Cl/te0+cshjGP7bHtZorReBDiwi5U/8QJjZGT4NbXvDPYP1jzodS2LwabMkl5OEChT2Cg=="
+  "signature": "wyjV4cw6Ck3SVGYmra/dWm8vGvzd4pOuZy9AEMXsPzkxD2TnOjA8M8ijrzAemYOFfKipfhIyP2SXkXIu5qApDA=="
 }
